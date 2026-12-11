@@ -1,6 +1,6 @@
 # NAVTEX Decoder
 
-This is repository is no longer updated. See [`bgm60/NavWhisper`](https://github.com/bgm60/NavWhisper) for the latest developments.
+***This is repository is no longer updated. See [`bgm60/NavWhisper`](https://github.com/bgm60/NavWhisper) for the latest developments.***
 
 A from-scratch software decoder for NAVTEX, the maritime safety broadcast
 service. It takes demodulated audio from a receiver, either live from a
